@@ -248,5 +248,7 @@ Staff: field-facing hive records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
